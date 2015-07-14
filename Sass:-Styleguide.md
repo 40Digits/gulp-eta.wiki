@@ -60,3 +60,22 @@ Component level name-spacing:
 * section-welcome
 * module-wysiwyg
 * module-accordion
+
+## Comments
+Use comments to separate logical groups of styles within a document. This also allows us to convert from .scss <-> .sass without any hiccups. To get uniforminity with comments, please use the following three.
+
+* The top level of your sass file should contain the name in all uppercase
+* Inside your sass file, divide sections up with a comment header
+* And for single properties, use //
+
+```
+//=================================
+// GLOBAL STYLES
+//=================================
+
+//---------------------------------
+// Section Comment Header
+//---------------------------------
+
+// Property comments
+```
