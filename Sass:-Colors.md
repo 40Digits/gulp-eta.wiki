@@ -1,5 +1,3 @@
-# Colors
-
 With the influx of color usage with designers, it's at times best to organize your colors by tone. In the past we've run into concerns where we would name colors by obscure names or we would have 5 different variations of light, lighter, dark ... etc.
 
 The updated format looks something like this. As with fonts, we are utilizing a list map.
