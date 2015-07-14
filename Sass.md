@@ -54,7 +54,9 @@
 └───vendor/
 ```
 
-### High Level Overview
+***
+
+# High Level Overview
 
 #### base/
 To us the base/ folder holds the boilerplate code for a project. It acts as a base layer or foundation of the project. More often than not, it will contain your reset, print styles, forms, and any global typography rules. In a sense, these are your standard styles for commonly used HTML elements.
