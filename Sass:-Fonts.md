@@ -1,6 +1,8 @@
 ##Fonts
 
-There are two files you will be working with. `/utils/_fonts.scss` and `/utils/_symbols.scss`.
+There are two files you will be working with:
+* `/utils/_fonts.scss`
+* `/utils/_symbols.scss`
 
 For an in-depth guide on `@font-face` and fonts in general see the 40D wiki posts:
 * [How to utilize @font-face Fonts](http://wiki.40digits.net/resources/how-to-utilize-font-face-fonts/)
