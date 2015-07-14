@@ -6,7 +6,7 @@ Sprites are built through [css-sprite](https://www.npmjs.com/package/sprity) and
 
 ***
 
-## Sample Sass
+### Sample Sass
 
 All of the individual sprite assets are generated at the very top of the Sass file, followed by mixins.
 ```scss
@@ -47,7 +47,7 @@ $test: -2px -2px 15px 15px;
 }
 ```
 
-## Example Usage
+### Example Usage
 
 ```scss
 .class:before {
@@ -73,7 +73,7 @@ Please note that you must follow the following when using sprites:
 
 ***
 
-## Creating Sprite Assets
+### Creating Sprite Assets
 * All assets must be 2x the size. If your sprite asset is 50x50 pixels, you will need to make it 100x100 pixels so that correct retina assets are generated.
 * All sprite assets must be saved to `_src/sprites/`
 * All sprite assets must be PNG files
