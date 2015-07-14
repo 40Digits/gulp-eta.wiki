@@ -2,14 +2,14 @@
 
 #### Primary Folders
 ```bash
-├───base/
-├───components/
-├───layout/
-├───modules/
-├───pages/
-├───settings/
-├───utils/
-└───vendor/
+├───base/                         # These styles set the base of your applications
+├───components/                   # Macro-level components, think widgets
+├───layout/                       # Styles that handle the global structure of application
+├───modules/                      # Micro-level components, repeatable & re-usable
+├───pages/                        # Page specific styles
+├───settings/                     # Options for the Sass
+├───utils/                        # Utilities to make your development faster & more efficient
+└───vendor/                       # Vendor styles
 ```
 
 #### File Structure
