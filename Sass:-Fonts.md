@@ -32,7 +32,7 @@ Right underneath the `@font-face & @import` all of your font imports should be p
 When adding custom fonts, utilize these guidelines:
 
 * Place all fonts into their own unique folder.
-* If you need to, you can change the font-family name to something more readable. 
+* Change the font-family name to something more readable. 
 
 When using services such as Typekit or Google Fonts, you need not worry about font imports. However, you should define variables and or placeholders to use fonts easier.
 
