@@ -1,5 +1,3 @@
-# Fonts
-
 There are two files you will be working with:
 * `/utils/_fonts.scss`
 * `/utils/_symbols.scss`
@@ -8,7 +6,7 @@ For an in-depth guide on `@font-face` and fonts in general see the 40D wiki post
 * [How to utilize @font-face Fonts](http://wiki.40digits.net/resources/how-to-utilize-font-face-fonts/)
 * [How to create and utilize icon fonts with Fontello](http://wiki.40digits.net/resources/how-to-create-and-utilize-icon-fonts/) (some information is out-dated)
 
-### fonts.scss
+## fonts.scss
 
 Depending on the font service utilized, some or all of the options would apply to the project. Generally speaking when using a service like fontsquirrel.com or fonts.com, you'll end up utilizing a `@font-face` font. 
 
@@ -119,7 +117,7 @@ And to pull a font, you would use the following.
 
 By default if you only use the font name, it will default to the regular style. If you add a second variable, it should reflect the weight that you assigned in your font list map.
 
-### Font Mixin
+## Font Mixin
 
 An alternative to the function, you could utilize a mixin to pull in the family and any weights associated with it. 
 ```scss
