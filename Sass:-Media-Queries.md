@@ -1,5 +1,3 @@
-# Media Queries
-
 To adjust the current breakpoints, edit under `/settings/_options.scss`. We highly recommend you keep them as is, but no project is the same, and new breakpoints will be needed.
 
 ```scss
@@ -109,7 +107,7 @@ $mq: (
 ```
 Simply type `mq` followed by Tab. This will produce the snippet necessary. Follow up with couple more Tabs to fill in the correct settings.
 
-### Custom Media Query Values
+## Custom Media Query Values
 
 At times you just need a breakpoint value without having to add it to the list map. The reason we have a list of breakpoints is to keep our development concise and not to overuse breakpoint values. However, there are times that you will need a specific breakpoint to make it work. 
 
