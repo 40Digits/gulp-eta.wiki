@@ -13,7 +13,7 @@
 ```javascript
     // get a reference to the template
 var mytemplate = require('../templates/mytemplate.ejs'),
-    title = 'Here's the title',
+    title = 'Here\'s the title',
     subtitle = 'This is a sweet subtitle',
     body = 'Lorem ipsum...';
 
