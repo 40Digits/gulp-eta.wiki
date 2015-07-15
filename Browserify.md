@@ -167,3 +167,11 @@ or multiple selectors
 ```javascript
 waitFor('header.some-class, .another-class', hello);
 ```
+
+# Transforms
+
+Browserify can utilize transform modules, like Babel or CoffeeScript, to transform your module's code. Declare your transforms in the configuration object that you pass into your instance of `gulp-eta` and Browserify will handle that.
+
+[Here's a good list of Browserify Transforms](https://github.com/substack/node-browserify/wiki/list-of-transforms)
+
+Eta makes use of the [EJS]() and [Browserify Shim]() transforms.
