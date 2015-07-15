@@ -148,4 +148,22 @@ var module = require('module');
 
 #### `_src/js/lib/waitFor.js`
 
-`waitFor` is a simple helper module you can use to keep a module's functionality from running until a selector is in the DOM.
+`waitFor` is a simple helper module you can use to keep a module's functionality from running until a selector is in the DOM. After running the `init` task you will also notice that this file has been aliased inside of `package.json` so that you can simply use `require('waitFor')` inside of your modules. That way you don't have to mess with all the relative paths.
+
+**Examples:**
+
+```javascript
+var waitFor = require('waitFor');
+
+function hello() {
+  console.log('Hello!');
+}
+
+waitFor('header.some-class', hello);
+```
+
+or multiple selectors
+
+```javascript
+waitFor('header.some-class, .another-class', hello);
+```
