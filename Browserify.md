@@ -1,9 +1,11 @@
 # Contents
 
 * [Folder Structure](#folder-structure)
+* [Introduction](#introduction)
 * [Bundles](#bundles)
 * [Quick CommonJS Overview](#quick-commonjs-overview)
 * [Relative Dependencies](#relative-dependencies)
+* [waitFor Helper](#waitfor-helper)
 
 # Folder Structure
 
@@ -14,6 +16,13 @@
 ├───templates/           # EJS templates
 └───views/               # Page-specific code
 ```
+
+# Introduction
+
+Browserify takes a set of js files and concatenates them into a single bundle file to be used on all of your pages. It doesn't do anything fancy when the page loads. It does its work while you're developing. The idea is to have a single HTTP request for your scripts instead of multiple requests for script files which block the rendering of your page. You also take advantage of browser caching since you are always serving the same file.
+
+For a better overview [check out this article](http://benclinkinbeard.com/posts/how-browserify-works/)
+For a more in-depth understanding of Browserify, [check out the Browserify handbook(https://github.com/substack/browserify-handbook).
 
 # Bundles
 
@@ -134,3 +143,9 @@ Reference a module installed with `npm install module`:
 ```javascript
 var module = require('module');
 ```
+
+# waitFor Helper
+
+#### `_src/js/lib/waitFor.js`
+
+`waitFor` is a simple helper module you can use to keep a module's functionality from running until a selector is in the DOM.
