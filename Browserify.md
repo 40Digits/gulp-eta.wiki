@@ -174,4 +174,4 @@ Browserify can utilize transform modules, like Babel or CoffeeScript, to transfo
 
 [Here's a good list of Browserify Transforms](https://github.com/substack/node-browserify/wiki/list-of-transforms)
 
-Eta makes use of the [[EJS|Browserify:-EJS]] and [Browserify Shim](Browserify:-Browserify-Shim) transforms.
+Eta makes use of the [[EJS|Browserify:-EJS]] and [[Browserify Shim|Browserify:-Browserify-Shim]] transforms.
