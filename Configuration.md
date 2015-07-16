@@ -128,4 +128,4 @@ When these are merged the configuration that Eta would use is:
 
 ***
 
-**[[See all available options associated with each task|Tasks]]**
+## [[See all available options associated with each task|Tasks]]**
