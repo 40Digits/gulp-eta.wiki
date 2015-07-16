@@ -8,4 +8,4 @@ For an in-depth understanding of how to use Browserify Shim [check out the docs]
 
 For info on how to shim things into your project, check out the [Browserify Shim docs](https://github.com/thlorenz/browserify-shim)
 
-By default Eta shims `jQuery` into your project after you run `gulp init`.
+By default Eta shims `jQuery` into your project after you run `gulp init`, making the assumption that it is being pulled in externally from a CDN or something.
