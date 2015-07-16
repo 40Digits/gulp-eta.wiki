@@ -51,7 +51,7 @@ The default folder structure looks like this:
 └───node_modules
 ```
 
-**Examples:**
+### Examples
 
 Checkout the [examples](https://github.com/40Digits/gulp-eta/tree/master/examples) for some common configurations.
 
