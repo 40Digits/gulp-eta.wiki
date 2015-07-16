@@ -15,7 +15,7 @@ eta(gulp, options);
 
 `options` is a dictionary. Include all your overrides in it.
 
-*Note:* Passing in an `options` object does not replace the entire default configuration object. Rather, it takes the default dictionary and deep merges it with your settings so that it continues to use the defaults unless otherwise declared by you.
+*Note:* Passing in an `options` object does not replace the entire default configuration object. Rather, it takes the default dictionary and deep merges it with your settings so that it continues to use the default settings that have not been added or overridden by you.
 
 # Understanding the Merge
 
