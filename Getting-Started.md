@@ -57,7 +57,7 @@ Checkout the [examples](https://github.com/40Digits/gulp-eta/tree/master/example
 
 At this point you have three options.
 
-**1.** You can either go ahead and run `gulp init` to use Eta's default configuration to setup your source files and install the necessary depencies.
+**1.** You can either go ahead and run [`gulp init`](tasks#init) to use Eta's default configuration to setup your source files and install the necessary depencies.
 
 **2.** You can pass in your own configuration to the Eta instance in `gulpfile.js` to meet your needs, then run `gulp init` to set up all of the source files where you need them.
 
