@@ -1,3 +1,19 @@
+# Contents
+
+* [default]()
+* [init]()
+* [symbols]()
+* [sass]()
+* [images]()
+* [sprites]()
+* [browserify]()
+* [static]()
+* [watch]()
+* [browserSync]()
+* [minifyCss]()
+* [minifyJs]()
+* [production]()
+
 # `default`
 
 Runs the specified default tasks.
