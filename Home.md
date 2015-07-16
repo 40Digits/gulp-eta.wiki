@@ -59,11 +59,11 @@ Checkout the [examples](https://github.com/40Digits/gulp-eta/tree/master/example
 
 At this point you have three options.
 
-1) You can either go ahead and run `gulp init` to use Eta's default configuration to setup your source files and install the necessary depencies.
+**1)** You can either go ahead and run `gulp init` to use Eta's default configuration to setup your source files and install the necessary depencies.
 
-2) You can pass in your own configuration to the Eta instance in `gulpfile.js` to meet your needs, then run `gulp init` to set up all of the source files where you need them.
+**2)** You can pass in your own configuration to the Eta instance in `gulpfile.js` to meet your needs, then run `gulp init` to set up all of the source files where you need them.
 
-3) You can skip `gulp init` and set up your project however you want. If you elect to go this route make sure to let Eta know where all of your source files are and where you want the compiled assets to be created using the `scaffold` option. Or else the Eta `gulp` tasks won't work.
+**3)** You can skip `gulp init` and set up your project however you want. If you elect to go this route make sure to let Eta know where all of your source files are and where you want the compiled assets to be created using the `scaffold` option. Or else the Eta `gulp` tasks won't work.
 
 ### 6. Run the tasks
 
