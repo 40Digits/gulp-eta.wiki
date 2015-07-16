@@ -24,7 +24,7 @@ Runs the specified default tasks.
 
 **Options:**
 ```javascript
-config.default = {
+options.default = {
   tasks: ['browserSync', 'symbols', 'sass', 'sprites', 'images', 'browserify']
 }
 ```
