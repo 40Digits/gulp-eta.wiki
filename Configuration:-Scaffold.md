@@ -6,8 +6,6 @@ Eta uses the scaffold object to handle paths. Below is the default configuration
 
 If you want an `asset` to be in the root of your app (where your gulpfile lives) then set it to `'/'`.
 
-*Note:* Make sure you set up your scaffold before you run `gulp init`.
-
 **Defaults:**
 ```javascript
 config.scaffold = {
@@ -32,7 +30,7 @@ config.scaffold = {
 }
 ```
 
-The folder stucture looks like this:
+The default folder structure looks like this:
 ```
 ├───_src
 │   ├───images
