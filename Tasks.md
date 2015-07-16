@@ -1,20 +1,24 @@
 # Contents
 
-* [default]()
-* [init]()
-* [symbols]()
-* [sass]()
-* [images]()
-* [sprites]()
-* [browserify]()
-* [static]()
-* [watch]()
-* [browserSync]()
-* [minifyCss]()
-* [minifyJs]()
-* [production]()
+* [default](#default)
+* [init](#init)
+* [symbols](#symbols)
+* [sass](#sass)
+* [images](#images)
+* [sprites](#sprites)
+* [browserify](#browserify)
+* [static](#static)
+* [watch](#watch)
+* [browserSync](#browserSync)
+* [minifyCss](minifyCss)
+* [minifyJs](minifyJs)
+* [production](production)
 
-# `default`
+# default
+
+```bash
+gulp default
+```
 
 Runs the specified default tasks.
 
@@ -25,7 +29,11 @@ config.default = {
 }
 ```
 
-# `init`
+# init
+
+```bash
+gulp init [-p, --proxy] [<vhost>]
+```
 
 Creates a `_src` directory, installs some starter modules. If you run this a second time it will abort if the `_src` directory has already been created.
 
@@ -49,7 +57,11 @@ gulp init --proxy awesome.local
 
 *Note:* [Make sure your scaffold is configured](#scaffold) before you run this.
 
-# `symbols`
+# symbols
+
+```bash
+gulp symbols
+```
 
 Generates your icon font, preview file, and sass file.
 
@@ -70,7 +82,11 @@ options.symbols = {
 }
 ```
 
-# `sass`
+# sass
+
+```bash
+gulp sass
+```
 
 Compiles your sass files.
 
@@ -97,7 +113,11 @@ options.autoprefixer = {
 };
 ```
 
-# `images`
+# images
+
+```bash
+gulp images
+```
 
 Moves image copies from a source folder, performs optimizations, then outputs them into the assets folder.
 
@@ -112,7 +132,11 @@ options.images = {
 }
 ```
 
-# `sprites`
+# sprites
+
+```bash
+gulp sprites
+```
 
 Compiles sprite assets into a sprite sheet, and generates a sass file for mixins & variable use.
 
@@ -142,7 +166,11 @@ options.sprites = {
 }
 ```
 
-# `browserify`
+# browserify
+
+```bash
+gulp browserify
+```
 
 Compiles all of your CommonJS modules into bundles. Make sure you have configured your bundles.
 
@@ -162,7 +190,11 @@ options.browserify = {
 }
 ```
 
-# `static`
+# static
+
+```bash
+gulp static
+```
 
 Creates static HTML files from HTML partials
 
@@ -178,7 +210,11 @@ options.static = {
 }
 ```
 
-# `watch`
+# watch
+
+```bash
+gulp watch
+```
 
 Watches for changes on source files, and when a file is added, removed, or edited, it runs the necessary task.
 
@@ -223,7 +259,11 @@ gulp.task('my-custom-task', function() {
 });
 ```
 
-# `browserSync`
+# browserSync
+
+```bash
+gulp browserSync
+```
 
 Starts Browser Sync and runs `watch` in tandem.
 
@@ -245,14 +285,26 @@ config.browserSync = {
 }
 ```
 
-# `minifyCss`
+# minifyCss
+
+```bash
+gulp minifyCss
+```
 
 Minifies your compiled stylesheets
 
-# `minifyJs`
+# minifyJs
+
+```bash
+gulp minifyJs
+```
 
 Minifies your compiled JavaScript files
 
-# `production`
+# production
+
+```bash
+gulp production
+```
 
 Re-builds optimized, compressed css and js files to the assets folder, as well as output their file sizes to the console. It's a shortcut for running the following tasks: `['minifyCss', 'uglifyJs']`.
