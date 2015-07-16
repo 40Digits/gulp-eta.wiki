@@ -1,5 +1,3 @@
-# Getting Started
-
 Assuming you have [Node](https://nodejs.org/) installed...
 
 ### 1. Init `package.json`
