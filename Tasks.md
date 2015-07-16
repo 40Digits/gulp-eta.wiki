@@ -10,9 +10,9 @@
 * [static](#static)
 * [watch](#watch)
 * [browserSync](#browsersync)
-* [minifyCss](minifycss)
-* [minifyJs](minifyjs)
-* [production](production)
+* [minifyCss](#minifycss)
+* [minifyJs](#minifyjs)
+* [production](#production)
 
 # default
 
