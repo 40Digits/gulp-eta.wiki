@@ -30,6 +30,11 @@ For a more in-depth understanding of Browserify, [check out the Browserify handb
 To create bundles add items to the array in `_src/js/config/bundles.js`.
 
 ```javascript
+// This file should be `require`d in `gulpfile.js`
+// and set on options.browserify.bundles
+// so that the gulp task knows which bundles to make
+
+// Main bundle config
 var main = {
   outputName: 'main.js',
   entries: [
@@ -37,7 +42,7 @@ var main = {
     './modules/sampleModule'
   ]
 };
-
+// Blog bundle config
 var blog = {
   outputName: 'blog.js',
   entries: [
@@ -45,7 +50,7 @@ var blog = {
     './views/blog'
   ]
 };
-
+// Expose an array including the bundles
 module.exports = [main, blog];
 ```
 
