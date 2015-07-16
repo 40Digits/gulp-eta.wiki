@@ -70,3 +70,9 @@ If you want your CSS files in the assets folder:
 ```javascript
 options.scaffold.assets.styles = 'css';
 ```
+
+If you want to rename your source js folder:
+
+```javascript
+options.scaffold.source.scripts = 'scripts';
+```
