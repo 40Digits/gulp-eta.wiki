@@ -1,5 +1,7 @@
 **Make sure your scaffold is set up *before* you run `gulp init`.**
 
+***
+
 Eta uses the scaffold object to handle paths. Below is the default configuration. Override them to meet your needs. `source.root` and `assets.root` are relative to directory of your `gulpfile`, and all subsequent directories are respectively relative to `source.root` and `assets.root`.
 
 If you want an `asset` to be in the root of your app (where your gulpfile lives) then set it to `'/'`.
