@@ -55,7 +55,7 @@ gulp init --proxy awesome.local
 // uses awesome.local for proxy
 ```
 
-*Note:* [Make sure your scaffold is configured](scaffold) before you run this.
+*Note:* [[Make sure your scaffold is configured|Configuration:-Scaffold]] before you run this.
 
 # symbols
 
