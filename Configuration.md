@@ -1,3 +1,7 @@
+### [[See all available options associated with each task|Tasks]]
+
+***
+
 # Introduction
 
 The beauty of Eta is that it takes care of a Big Gulp amount of the Gulp setup. It has a large setup of default configuration that it uses internally to do its work. However! You have the freedom to overwrite and even extend any setting to meet your needs.
@@ -125,7 +129,3 @@ When these are merged the configuration that Eta would use is:
   }
 }
 ```
-
-***
-
-## [[See all available options associated with each task|Tasks]]
