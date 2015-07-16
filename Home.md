@@ -53,7 +53,7 @@ gulp.task('mytask', function() {
 });
 ```
 
-Checkout the [examples](/examples) for some common configurations.
+Checkout the [examples](https://github.com/40Digits/gulp-eta/tree/master/examples) for some common configurations.
 
 ### 5. Your choice
 
