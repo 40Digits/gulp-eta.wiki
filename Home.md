@@ -65,6 +65,8 @@ At this point you have three options.
 
 **3.** You can skip `gulp init` and set up your project however you want. If you elect to go this route make sure to let Eta know where all of your source files are and where you want the compiled assets to be created using the `scaffold` option. Or else the Eta `gulp` tasks won't work.
 
+**Whatever route you take** make sure you [configure Eta](configuration) to meet the needs of your project. Eta will not work without your `scaffold` being correctly configured.
+
 ### 6. Run the tasks
 
 ```bash
