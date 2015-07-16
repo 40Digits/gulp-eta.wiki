@@ -61,9 +61,9 @@ At this point you have three options.
 
 **2.** You can pass in your own configuration to the Eta instance in `gulpfile.js` to meet your needs, then run `gulp init` to set up all of the source files where you need them.
 
-**3.** You can skip `gulp init` and set up your project however you want. If you elect to go this route make sure to let Eta know where all of your source files are and where you want the compiled assets to be created using the `scaffold` option. Or else the Eta `gulp` tasks won't work.
+**3.** You can skip `gulp init` and set up your project however you want. If you elect to go this route make sure to let Eta know where all of your source files are and where you want the compiled assets to be created using the [[`scaffold`|Configuration:-Scaffold]] option. Or else the Eta `gulp` tasks won't work.
 
-**Whatever route you take** make sure you [configure Eta](configuration) to meet the needs of your project. Eta will not work without your `scaffold` being correctly configured.
+**Whatever route you take** make sure you [configure Eta](configuration) to meet the needs of your project. Eta will not work without your [[`scaffold`|Configuration:-Scaffold]] being correctly configured.
 
 ### 6. Run the tasks
 
