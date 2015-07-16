@@ -2,7 +2,7 @@
 
 The beauty of Eta is that it takes care of a Big Gulp amount of the Gulp setup. It has a large setup of default configuration that it uses internally to do its work. However! You have the freedom to overwrite and even extend any setting to meet your needs.
 
-*gulpfile.js`
+*`gulpfile.js`*
 ```javascript
 var gulp = require('gulp');
 var eta = require('gulp-eta');
