@@ -63,9 +63,9 @@ So what modules should you include in the `entries` array? Interesting question.
 
 Browserify does some magic to include modules that are `require`d from other modules even if they aren't included in the `entries` array. However it's not a mind reader. It needs to know where to start. So typically the modules you will include in the `entries` array are the ones that don't export anything. They are kind of the end of the dependency chain.
 
-**For example**. Consider the four imaginary files in [the following section](#quick-commonjs-overview). Only `d.js` would need to be included in `entries`. While all four modules will need to be included in the bundle Browserify is smart enough to take care of pulling in `a.js`, `b.js`, and `c.js` through the dependency chain.
+**For example**. Consider the four imaginary files in [the following section](#quick-commonjs-overview). Only `d.js` would need to be included in `entries`. While all four modules will need to be included in the bundle Browserify is smart enough to take care of pulling in `a.js`, `b.js`, and `c.js` through the dependency chain when running `gulp browserify`.
 
-In this case `bundles.js` would look like this:
+In this case `bundles.js` would look something like this:
 
 ```javascript
 var main = {
