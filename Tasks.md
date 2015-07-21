@@ -179,7 +179,7 @@ Compiles all of your CommonJS modules into bundles. Make sure you have configure
 options.browserify = {
   debug: false,
   // path to the config file where you will set up your bundles
-  bundleConfig: '_src/js/config/bundles.js',
+  bundleConfig: p.join(options.source.scripts, 'config/bundles.js'),
   // to set up bundles directly in your options
   // not recommended because using this method will not
   // automatically bundle when using the `watch` task
