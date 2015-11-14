@@ -10,22 +10,22 @@ If you want an `asset` to be in the root of your app (where your gulpfile lives)
 ```javascript
 config.scaffold = {
   source: {
-    root:     '_src',
-    images:   'images',
-    scripts:  'js',
-    sprites:  'sprites',
-    styles:   'sass',
-    symbols:  'symbols',
-    static:   'static'
+    root:       '_src',
+    images:     'images',
+    browserify: 'js',
+    sprites:    'sprites',
+    sass:       'sass',
+    symbols:    'symbols',
+    static:     'static'
   },
   assets: {
-    root:     'assets',
-    images:   'images',
-    sprites:  'images/sprites',
-    scripts:  'js',
-    styles:   '/',
-    symbols:  'fonts/symbols',
-    static:   '/'
+    root:       'assets',
+    images:     'images',
+    sprites:    'images/sprites',
+    browserify: 'js',
+    sass:       '/',
+    symbols:    'fonts/symbols',
+    static:     '/'
   }
 }
 ```
@@ -70,11 +70,11 @@ options.scaffold.source.root = 'source';
 If you want your CSS files in the assets folder:
 
 ```javascript
-options.scaffold.assets.styles = 'css';
+options.scaffold.assets.sass = 'css';
 ```
 
 If you want to rename your source js folder:
 
 ```javascript
-options.scaffold.source.scripts = 'scripts';
+options.scaffold.source.browserify = 'scripts';
 ```
