@@ -27,7 +27,7 @@ config.scaffold = {
     symbols:    'fonts/symbols',
     static:     '/'
   }
-}
+};
 ```
 
 The default folder structure looks like this:
