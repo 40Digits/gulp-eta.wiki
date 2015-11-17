@@ -19,7 +19,6 @@ eta(gulp);
 {
   "name": "my-project",
   "description": "This project is so sweet",
-  // ... all your other package.json stuff
   "eta": {
     "scaffold": {
       "assets": {
