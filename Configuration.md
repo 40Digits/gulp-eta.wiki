@@ -22,7 +22,7 @@ eta(gulp);
   // ... all your other package.json stuff
   "eta": {
     "scaffold": {
-      "assets: {
+      "assets": {
         "root": "public"
       }
     },
