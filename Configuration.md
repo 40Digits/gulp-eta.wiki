@@ -110,7 +110,7 @@ When these are merged the configuration that Eta would use is:
 
 Consider the above `defaults` object. When declaring the following **custom** options:
 ```javascript
-"eta: {
+"eta": {
   "autoprefixer": {
     "browsers": [
       "last 2 versions",
