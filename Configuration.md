@@ -11,8 +11,6 @@ The beauty of Eta is that it takes care of a Big Gulp amount of the Gulp setup. 
 var gulp = require('gulp');
 var eta = require('gulp-eta');
 
-// First param is your instance of gulp
-// Second param is your options object
 eta(gulp);
 ```
 
