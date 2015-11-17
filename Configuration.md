@@ -4,22 +4,41 @@
 
 # Introduction
 
-The beauty of Eta is that it takes care of a Big Gulp amount of the Gulp setup. It has a large setup of default configuration that it uses internally to do its work. However! You have the freedom to overwrite and even extend any setting to meet your needs.
+The beauty of Eta is that it takes care of a Big Gulp amount of the Gulp setup. It has a large setup of default configuration that it uses internally to do its work. However! You have the freedom to overwrite and even extend any setting to meet your needs. Put these options inside of your `package.json` file.
 
 *`gulpfile.js`*
 ```javascript
 var gulp = require('gulp');
 var eta = require('gulp-eta');
-var options = {}; // your options
 
 // First param is your instance of gulp
 // Second param is your options object
-eta(gulp, options);
+eta(gulp);
+```
+
+*`package.json`*
+```javascript
+{
+  "name": "my-project",
+  "description": "This project is so sweet",
+  // ... all your other package.json stuff
+  "eta": {
+    "scaffold": {
+      "assets: {
+        "root": "public"
+      }
+    },
+    "browserSync": {
+      "server": false,
+      "proxy": "l.my-site"
+    }
+  }
+}
 ```
 
 `options` is a dictionary. Include all your overrides in it.
 
-*Note:* Passing in an `options` object does not replace the entire default configuration object. Rather, it takes the default dictionary and deep merges it with your settings so that it continues to use the default settings that have not been added or overridden by you.
+*Note:* These options do not replace the entire default configuration object. Rather, it takes the default dictionary and deep merges it with your settings so that it continues to use the default settings that have not been added or overridden by you.
 
 # Understanding the Merge
 
@@ -54,14 +73,14 @@ var defaults = {
 
 When declaring your own options:
 ```javascript
-var options = {
-  sass: {
-    settings: {
-      indentedSyntax: false,
-      indentType: 'tab'
+"eta": {
+  "sass": {
+    "settings": {
+      "indentedSyntax": false,
+      "indentType": "tab"
     }
   }
-};
+}
 ```
 
 When these are merged the configuration that Eta would use is:
@@ -73,7 +92,7 @@ When these are merged the configuration that Eta would use is:
       outputStyle: 'nested', // remains default
       indentType: 'tab' // added
     }
-  }
+  },
   // remains default
   autoprefixer: {
     browsers: [
@@ -94,16 +113,16 @@ When these are merged the configuration that Eta would use is:
 
 Consider the above `defaults` object. When declaring the following **custom** options:
 ```javascript
-var options = {
-  autoprefixer: {
-    browsers: [
-      'last 2 versions',
-      'safari 5',
-      'ie 9',
-      'android 4'
+"eta: {
+  "autoprefixer": {
+    "browsers": [
+      "last 2 versions",
+      "safari 5",
+      "ie 9",
+      "android 4"
     ]
   }
-};
+}
 ```
 
 When these are merged the configuration that Eta would use is:
