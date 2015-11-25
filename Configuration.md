@@ -1,4 +1,4 @@
-### [All configuration options](#default)
+### [All configuration options](#the-entire-library-of-options)
 
 ***
 
