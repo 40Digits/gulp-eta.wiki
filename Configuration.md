@@ -1,4 +1,4 @@
-### [[See all available options associated with each task|Tasks]]
+### [All configuration options](#default)
 
 ***
 
@@ -142,6 +142,183 @@ When these are merged the configuration that Eta would use is:
       'android 4'
     ],
     cascade: true // remains default
+  }
+}
+```
+
+***
+
+# The entire library of options
+
+```json
+"eta": {
+
+  "scaffold": {
+    "source": {
+      "root":       "_src",
+      "images":     "images",
+      "browserify": "js",
+      "sprites":    "sprites",
+      "sass":       "sass",
+      "symbols":    "symbols",
+      "static":     "static"
+    },
+    "assets": {
+      "root":       "assets",
+      "images":     "images",
+      "browserify": "js",
+      "sprites":    "images/sprites",
+      "sass":       "/",
+      "symbols":    "fonts/symbols",
+      "static":     "/"
+    }
+  },
+
+  "images": {
+    "match": "**/*.+(png|jpg|jpeg|svg|gif)",
+    "settings": {
+      "progressive": true,
+      "optimizationLevel": 4
+    }
+  },
+
+  "browserify": {
+    "match": "**/*.+(js|ejs)",
+    "debug": false,
+    "uglify": false,
+    "bundles": [],
+    "bundleConfig": "_src/js/config/bundles.js",
+    "shim": { "jquery": "global:$" },
+    "aliases": {
+      "waitFor": "./_src/js/lib/waitFor.js"
+    }
+  },
+
+  "sprites": {
+    "match": "**/*.+(png)",
+    "destSass": "_src/sass/utils",
+    "settings": {
+      "src": "_src/sprites",
+      "retina": true,
+      "dimension": [
+        {
+          "ratio": 1, "dpi": 35
+        }, {
+          "ratio": 2, "dpi": 72
+        }
+      ],
+      "margin": 5,
+      "split": true,
+      "name": "sprite",
+      "style": "_sprites.scss",
+      "cssPath": "assets/images/sprites",
+      "template": "_src/sprites/template/scss.hbs",
+      "processor": "sass",
+      "orientation": "binary-tree",
+      "prefix": "sprite"
+    }
+  },
+
+  "sass": {
+    "match": "**/*.+(sass|scss)",
+    "minify": false,
+    "settings": {
+      "indentedSyntax": true,
+      "errLogToConsole": true,
+      "outputStyle": "nested"
+    },
+    "autoprefixer": {
+      "browsers": [
+        "last 2 versions",
+        "safari 5",
+        "ie 8",
+        "ie 9",
+        "android 4"
+      ],
+      "cascade": true
+    }
+  },
+
+  "symbols": {
+    "match": "*.+(svg)",
+    "tplCss": "_src/symbols/template/symbols.tpl.css",
+    "tplSass": "_src/symbols/template/symbols.tpl.scss",
+    "tplHtml": "_src/symbols/template/symbols.tpl.html",
+    "fontPath": "assets/fonts/symbols/",
+    "destSass": "_src/sass/utils",
+    "settings": {
+      "fontName": "symbols",
+      "appendCodepoints": false,
+      "centerHorizontally": true,
+      "normalize": true,
+      "fontHeight": false
+    },
+    "renameSass": {
+      "basename": "_symbols",
+      "extname": ".scss"
+    }
+  },
+
+  "static": {
+    "match": "**/*.+(html)",
+    "extension": ".html",
+    "settings": {
+      "prefix": "@@",
+      "basepath": "@file"
+    }
+  },
+
+  "browserSync": {
+    "before": ["watch"],
+    "settings": {
+      "server": true,
+      "open": true,
+      "notify": false,
+      "reloadOnRestart": true,
+      "files": [
+        "assets/**/*.*",
+        "./**/*.php",
+        "./**/*.css",
+        "./**/*.html",
+        "!node_modules/"
+      ]
+    }
+  },
+
+  "uglifyJs": {
+    "outputName": "",
+    "settings": {}
+  },
+
+  "watch": {
+    "browserify":  "browserify",
+    "sass":        "sass",
+    "symbols":     "symbols",
+    "images":      "images",
+    "sprites":     "sprites",
+    "static":      "static"
+  },
+
+  "init": {
+    "srcDir": "node_modules/gulp-eta/lib/_src",
+    "manifestPath": "./package.json",
+    "gulpfile": "./gulpfile.js",
+    "dependencies": ["sassqwatch"],
+    "devDependencies": ["gulp", "browserify-ejs", "browserify-shim"],
+    "stuffToAppend": {
+      "browser": {
+        "waitFor": "./_src/js/lib/waitFor.js"
+      },
+      "browserify-shim": { "jquery": "global:$" }
+    }
+  },
+
+  "default": {
+    "tasks": ["images", "browserify", "sass", "sprites", "symbols", "static", "browserSync"]
+  },
+
+  "production": {
+    "tasks": ["minifyCss", "uglifyJs"]
   }
 }
 ```
